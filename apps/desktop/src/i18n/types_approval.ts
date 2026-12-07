@@ -46,5 +46,8 @@ export interface ApprovalCopy {
     batchTitle: string
     batchSelected: (kept: number, total: number) => string
     batchNone: string
+    undo: string
+    undone: string
+    undoFailed: string
   }
 }
